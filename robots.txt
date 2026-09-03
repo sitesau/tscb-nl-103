@@ -12,4 +12,4 @@ Disallow: /
 User-agent: DotBot
 Disallow: /
 
-Sitemap: https://seo-company-brisbane-comparison-3ae770cadcf130c689b718122cbc.surge.sh/sitemap.xml
+Sitemap: https://aumedia.neocities.org/seo-company-brisbane-comparison-3ae770cadcf130c689b718122cbc/sitemap.xml
